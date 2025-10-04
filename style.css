@@ -1,0 +1,73 @@
+/* CSS untuk tampilan yang ceria dan rapi */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f8ff; /* Warna biru langit yang lembut */
+    background-image: url(mim.jpg);
+    font-family: 'Press Start 2P', cursive;
+    color: #333;
+}
+
+h1 {
+    color: #ff6347; /* Warna tomat yang ceria */
+    text-shadow: 2px 2px #fdfd96;
+    margin-bottom: 20px;
+}
+
+/* Wadah utama untuk game dan sidebar */
+#main-container {
+    display: flex;
+    align-items: center; /* Membuat canvas dan sidebar sejajar di tengah */
+    gap: 20px; /* Memberi jarak antara game dan gambar */
+}
+
+#gameCanvas {
+    border: 8px solid #333;
+    border-radius: 10px;
+    background-color: #90ee90; /* Warna hijau muda untuk arena */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Style untuk kolom gambar di samping */
+#sidebar-container {
+    width: 200px;
+    text-align: center;
+    padding: 15px;
+    background-color: #fffacd; /* LemonChiffon */
+    border-radius: 10px;
+    border: 4px dashed #daa520; /* Goldenrod */
+}
+
+#sidebar-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+#sidebar-container p {
+    font-size: 0.7em;
+    margin-top: 10px;
+    color: #555;
+}
+
+#ui-container {
+    display: flex;
+    justify-content: space-between;
+    width: 600px; /* Sesuaikan dengan lebar canvas */
+    margin-top: 20px;
+    font-size: 1.2em;
+}
+
+#score {
+    color: #4169e1; /* Royal Blue */
+}
+
+#highScore {
+    color: #daa520; /* Goldenrod */
+}
